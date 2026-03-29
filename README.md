@@ -1,7 +1,7 @@
 # Hi, I'm Eya Dhrif — Problem Lover!
 
 Applied Mathematics and Modeling Engineering student, specializing in **AI, deep learning, and statistical modeling**.
-I enjoy crafting things that matter — from intelligent systems to full-stack web apps — and I never stop being curious about what comes next.
+I enjoy crafting things that matter  from intelligent systems to full-stack web apps  and I never stop being curious about what comes next.
 
 ---
 
@@ -13,7 +13,7 @@ I enjoy crafting things that matter — from intelligent systems to full-stack w
   A local LLM memory system that brings together semantic search, a knowledge graph, and a PPO-based RL agent to adaptively select and retrieve relevant memories. *(In progress)*
 
 - **Micrograd Rebuilding** - [repo](https://github.com/eyadhrif/micrograd-zero-to-hero.git) :
-  A ground-up reimplementation of Andrej Karpathy's micrograd — a minimal autograd engine with backpropagation — built to solidify a deep understanding of how neural networks really work.
+  A ground-up reimplementation of Andrej Karpathy's micrograd  a minimal autograd engine with backpropagation  built to solidify a deep understanding of how neural networks really work.
 
 - **AI Education Impact Statistics** - [repo](https://github.com/Taha2053/AI-Education-Impact-Statistics-project.git) :
   A university research project exploring how AI affects student knowledge across different countries, presented through data visualization and comparative analysis.
@@ -29,7 +29,7 @@ I enjoy crafting things that matter — from intelligent systems to full-stack w
 ### Web & Full-Stack
 
 - **Nour al-Habib** - [repo](https://github.com/Taha2053/Nour-al-Habib.git) - [live](https://nour-al-habib.vercel.app/) :
-  An Islamic web app with a clean, thoughtful design — includes prayer times, a Quran reader, Qibla direction, Hijri calendar, Duas, tasbeeh counter, and Arabic learning tools.
+  An Islamic web app with a clean, thoughtful design  includes prayer times, a Quran reader, Qibla direction, Hijri calendar, Duas, tasbeeh counter, and Arabic learning tools.
 
 - **Portfolio** - [repo](https://github.com/eyadhrif/ED-Log.git) - [live]() :
   My personal space on the web — projects, thoughts, and everything in between.
