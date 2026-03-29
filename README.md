@@ -32,7 +32,7 @@ I enjoy crafting things that matter  from intelligent systems to full-stack web 
   An Islamic web app with a clean, thoughtful design  includes prayer times, a Quran reader, Qibla direction, Hijri calendar, Duas, tasbeeh counter, and Arabic learning tools.
 
 - **Portfolio** - [repo](https://github.com/eyadhrif/ED-Log.git) - [live]() :
-  My personal space on the web — projects, thoughts, and everything in between.
+  My personal space on the web projects, thoughts, and everything in between.
 
 ---
 
