@@ -47,16 +47,3 @@ I enjoy crafting things that matter  from intelligent systems to full-stack web 
 
 - **Application de Gestion des PFE** - [repo]() :
   A full-stack Java application built for managing end-of-study projects, developed as part of a university assignment.
-
----
-
-## Experience
-
-- **AI Research Intern**, Cabinet Mourad Guellaty (2026) :
-  LLM-based financial reasoning agent and an AI-assisted audit verification pipeline.
-
-- **Risk Advisory Intern**, EY (2025) :
-  Credit default prediction with XGBoost (AUC 0.98), SHAP and LIME explainability, Streamlit scoring app.
-
-- **AI Intern**, MGD (2025) :
-  Medical speech-to-text, comparative study of Kaldi, wav2vec 2.0 and Whisper.
