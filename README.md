@@ -6,7 +6,6 @@ I enjoy crafting things that matter  from intelligent systems to full-stack web 
 - Currently in my 3rd year at ENSIT, alongside an **M2 in Data Science**
 - **Bronze Award (3rd place)** at the Global Competition on Design for Futures (GCD4F), Beijing 2026, with MindEase
 - Co-authoring a research paper on MindEase
-- Looking for a **PFE / end-of-studies internship in AI/ML**
 
 ---
 
