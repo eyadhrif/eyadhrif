@@ -15,6 +15,12 @@ I enjoy crafting things that matter  from intelligent systems to full-stack web 
 - **MindEase** - [repo](https://github.com/Taha2053/MindEase) :
   A Chrome and Firefox extension for adaptive reading, where a Q-learning agent adapts chunking, simplification and visual support to each learner. Built with The Architects for GCD4F 2026 in Beijing, China, where it won 3rd place globally.
 
+- **CardioAgent-Ops** - [repo](https://github.com/Taha2053/cadrioagent-ops) :
+  A cardio-acoustic research platform combining audio-model tuning with MLflow, ONNX inference, Qdrant evidence retrieval, and three LangGraph agents served through a streaming FastAPI workbench.
+
+- **Sentinel** - *(private)* :
+  An AI-assisted audit verification pipeline built during my internship at an audit and advisory firm. LangGraph orchestration with a SQLite + ChromaDB memory layer, checking financial documents against Tunisian accounting standards, with a redaction layer before any LLM call. *(In progress)*
+
 - **Micrograd Rebuilding** - [repo](https://github.com/eyadhrif/micrograd-zero-to-hero.git) :
   A ground-up reimplementation of Andrej Karpathy's micrograd  a minimal autograd engine with backpropagation  built to solidify a deep understanding of how neural networks really work.
 
