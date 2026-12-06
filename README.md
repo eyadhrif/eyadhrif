@@ -3,10 +3,6 @@
 Applied Mathematics and Modeling Engineering student, specializing in **AI, deep learning, and statistical modeling**.
 I enjoy crafting things that matter  from intelligent systems to full-stack web apps  and I never stop being curious about what comes next.
 
-- Currently in my 3rd year at ENSIT, alongside an **M2 in Data Science**
-- **Bronze Award (3rd place)** at the Global Competition on Design for Futures (GCD4F), Beijing 2026, with MindEase
-- Co-authoring a research paper on MindEase
-
 ---
 
 ## Projects
@@ -16,8 +12,8 @@ I enjoy crafting things that matter  from intelligent systems to full-stack web 
 - **LocMemory** - [repo](https://github.com/Taha2053/LocMemory.git) :
   A local LLM memory system that brings together semantic search, a knowledge graph, and a PPO-based RL agent to adaptively select and retrieve relevant memories. *(In progress)*
 
-- **MindEase** :
-  An adaptive learning assistant where an 81-state Q-learning agent adapts content chunking, simplification, visual support and summaries from live interaction signals. Bronze Award at GCD4F 2026, Beijing.
+- **MindEase** - [repo](https://github.com/Taha2053/MindEase) :
+  A Chrome and Firefox extension for adaptive reading, where a Q-learning agent adapts chunking, simplification and visual support to each learner. Built with The Architects for GCD4F 2026 in Beijing, China, where it won 3rd place globally.
 
 - **Micrograd Rebuilding** - [repo](https://github.com/eyadhrif/micrograd-zero-to-hero.git) :
   A ground-up reimplementation of Andrej Karpathy's micrograd  a minimal autograd engine with backpropagation  built to solidify a deep understanding of how neural networks really work.
@@ -45,5 +41,5 @@ I enjoy crafting things that matter  from intelligent systems to full-stack web 
 
 ### University & Workshop Projects
 
-- **Application de Gestion des PFE** - [repo]() :
+- **Application de Gestion des PFE** - [repo](https://github.com/Taha2053/Application-de-Gestion-des-PFEs) :
   A full-stack Java application built for managing end-of-study projects, developed as part of a university assignment.
